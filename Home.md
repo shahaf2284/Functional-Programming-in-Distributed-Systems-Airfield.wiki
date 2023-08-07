@@ -7,5 +7,5 @@ Welcome to the Functional-Programming-in-Distributed-Systems-Airfield wiki!
 * `c(controller).`
 * `controller:add_server(nodename[user@ip],xmin,xmax,ymin,ymax).`
 * `controller:init().`
-* 'controller:start_simulation().`
+* 'controller:start_simulation().'
 
