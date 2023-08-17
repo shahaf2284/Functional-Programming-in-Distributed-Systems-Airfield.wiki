@@ -1,6 +1,9 @@
 Welcome to the Functional-Programming-in-Distributed-Systems-Airfield wiki!
 
 **Instructions**
+
+
+*Alert* - make sure `controller.erl` has the correct ips and nodes.
 1. Open 6 terminals in the pyrlang folder.
 2. Run `epmd -daemon` on one of them, this will be the python node.
 3. Run `make example2` on one of the terminals, this will be your python node(graphics).
