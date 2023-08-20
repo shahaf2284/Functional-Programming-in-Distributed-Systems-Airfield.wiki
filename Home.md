@@ -4,6 +4,7 @@ Welcome to the Functional-Programming-in-Distributed-Systems-Airfield wiki!
 **Prerequisites** - Pyrlang - install from [Here](https://github.com/Pyrlang/Pyrlang)
 
 Pygame - install with `pip install pygame`
+
 If ran on only one pc, can use `./open_terminals.sh`.
 
 *Alert* - make sure `controller.erl` has the correct ips and nodes(lines 17-20)
